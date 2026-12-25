@@ -17,7 +17,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
-      - run: flutter create --platforms=android --org com.easyautotrading .
+      - run : flutter create --platforms=android --org com.easy_auto_trading_2 .
       - run: rm -f test/widget_test.dart
       - run: sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <application|' android/app/src/main/AndroidManifest.xml
       - run: flutter pub get

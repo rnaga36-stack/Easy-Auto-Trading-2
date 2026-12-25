@@ -1,4 +1,4 @@
-name: auto_trade_easy
+name: easy_auto_trading_2
 description: Multi-language Automated Intraday Trading App (Tamil, English, Hindi) with 20 NIFTY 50 stocks, micro-to-1L budget controls, and Kite Connect backend integration.
 publish_to: 'none'
 version: 2.0.0+2

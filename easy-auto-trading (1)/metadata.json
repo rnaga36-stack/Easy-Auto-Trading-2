@@ -1,0 +1,6 @@
+{
+  "name": "Easy Auto Trading",
+  "description": "Multi-language Automated Intraday Trading Simulator in Tamil, English, and Hindi with micro-budget presets, autonomous market scanner, and automated 2% Stop-Loss / 4% Profit Target protection.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

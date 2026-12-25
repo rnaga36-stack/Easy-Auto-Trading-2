@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0D7A5F" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="AutoTrade" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>Easy Auto Trading — எளிய ஆட்டோ டிரேடிங்</title>
+    <meta
+      name="description"
+      content="Multi-language Automated Intraday Trading Simulator in Tamil, English, and Hindi with ₹100/₹500 micro-budgets, autonomous market scanner, and 2% Stop-Loss protection."
+    />
+    <meta property="og:title" content="Easy Auto Trading — எளிய ஆட்டோ டிரேடிங்" />
+    <meta
+      property="og:description"
+      content="Multi-language Automated Intraday Trading Simulator in Tamil, English, and Hindi with automated Stop-Loss and Profit Target protection."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F6F8F7] text-[#111917] antialiased selection:bg-[#0D7A5F]/15 selection:text-[#095945]">
+    <div id="root"></div>
+    <script>
+      window.__deferredPwaPrompt = null;
+      window.__pwaInstalled = false;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__deferredPwaPrompt = e;
+        window.dispatchEvent(new Event('pwa-prompt-ready'));
+      });
+      window.addEventListener('appinstalled', function () {
+        window.__deferredPwaPrompt = null;
+        window.__pwaInstalled = true;
+        window.dispatchEvent(new Event('pwa-app-installed'));
+      });
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
